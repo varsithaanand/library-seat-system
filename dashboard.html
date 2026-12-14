@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - LibrarySeat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar"><div class="nav-container">
+<a class="logo" href="dashboard.html">📚 LibrarySeat</a>
+<div class="nav-links"><a class="active" href="dashboard.html">Dashboard</a><a href="my-bookings.html">My Bookings</a><button class="logout-btn" onclick="logout()">Logout</button></div>
+</div></nav>
+
+<main class="page-container">
+<section class="welcome-section">
+<div><h1>Welcome, <span id="studentName">Student</span> 👋</h1><p>Select an available seat and reserve your study space.</p></div>
+</section>
+
+<section class="stats-grid">
+<div class="stat-card"><div class="stat-icon">💺</div><div><small>Total Seats</small><h3 id="totalSeats">50</h3></div></div>
+<div class="stat-card"><div class="stat-icon">🟢</div><div><small>Available</small><h3 id="availableSeats">-</h3></div></div>
+<div class="stat-card"><div class="stat-icon">🔴</div><div><small>Booked Today</small><h3 id="bookedSeats">-</h3></div></div>
+</section>
+
+<section class="dashboard-card">
+<div class="section-header"><div><h2>Choose Your Seat</h2><p>Click an available seat to select it.</p></div></div>
+<div class="seat-legend"><span><i class="legend-seat available"></i>Available</span><span><i class="legend-seat selected"></i>Selected</span><span><i class="legend-seat booked"></i>Booked</span></div>
+<div id="seatMap" class="seat-map"><p>Loading seats...</p></div>
+
+<form id="bookingForm" class="booking-form">
+<input type="hidden" id="selectedSeat">
+<div class="form-row">
+<div class="form-group"><label for="bookingDate">Booking Date</label><input type="date" id="bookingDate" required></div>
+<div class="form-group"><label for="startTime">Start Time</label><input type="time" id="startTime" required></div>
+<div class="form-group"><label for="endTime">End Time</label><input type="time" id="endTime" required></div>
+</div>
+<div class="selected-seat-display">Selected Seat: <strong id="selectedSeatDisplay">None</strong></div>
+<button class="primary-btn" type="submit">Reserve Seat</button>
+</form>
+</section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

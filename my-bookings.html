@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Bookings - LibrarySeat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar"><div class="nav-container">
+<a class="logo" href="dashboard.html">📚 LibrarySeat</a>
+<div class="nav-links"><a href="dashboard.html">Dashboard</a><a class="active" href="my-bookings.html">My Bookings</a><button class="logout-btn" onclick="logout()">Logout</button></div>
+</div></nav>
+
+<main class="page-container">
+<section class="welcome-section"><div><h1>My Bookings 📖</h1><p>View and manage your library seat reservations.</p></div></section>
+<section class="dashboard-card">
+<div class="section-header"><div><h2>Booking History</h2><p>Your current and previous reservations.</p></div></div>
+<div class="table-container">
+<table class="booking-table">
+<thead><tr><th>Booking ID</th><th>Seat</th><th>Date</th><th>Start</th><th>End</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="bookingTableBody"><tr><td colspan="7" class="empty-cell">Loading bookings...</td></tr></tbody>
+</table>
+</div>
+</section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/bookings.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - LibrarySeat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar"><div class="nav-container">
+<a class="logo" href="admin.html">📚 LibrarySeat Admin</a>
+<div class="nav-links"><a class="active" href="admin.html">Admin Dashboard</a><button class="logout-btn" onclick="logout()">Logout</button></div>
+</div></nav>
+
+<main class="page-container">
+<section class="welcome-section"><div><h1>Admin Dashboard ⚙️</h1><p>Monitor library seats and bookings.</p></div></section>
+
+<section class="stats-grid">
+<div class="stat-card"><div class="stat-icon">💺</div><div><small>Total Seats</small><h3 id="totalSeats">-</h3></div></div>
+<div class="stat-card"><div class="stat-icon">🟢</div><div><small>Available Today</small><h3 id="availableSeats">-</h3></div></div>
+<div class="stat-card"><div class="stat-icon">🔴</div><div><small>Booked Today</small><h3 id="bookedSeats">-</h3></div></div>
+<div class="stat-card"><div class="stat-icon">📋</div><div><small>Today's Bookings</small><h3 id="todayBookings">-</h3></div></div>
+</section>
+
+<section class="dashboard-card">
+<div class="section-header"><div><h2>All Bookings</h2><p>Search and monitor reservations.</p></div><input id="searchBookings" class="search-input" placeholder="Search booking, student or seat..."></div>
+<div class="table-container">
+<table class="booking-table">
+<thead><tr><th>Booking ID</th><th>Student ID</th><th>Name</th><th>Seat</th><th>Date</th><th>Time</th><th>Status</th></tr></thead>
+<tbody id="adminBookingTableBody"><tr><td colspan="7" class="empty-cell">Loading...</td></tr></tbody>
+</table>
+</div>
+</section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

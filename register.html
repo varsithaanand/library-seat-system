@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - LibrarySeat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar"><div class="nav-container">
+<a class="logo" href="index.html">📚 LibrarySeat</a>
+<div class="nav-links"><a href="index.html">Home</a><a href="login.html">Login</a></div>
+</div></nav>
+
+<main class="auth-container">
+<div class="auth-card wide">
+<div class="auth-header"><div class="auth-icon">📝</div><h1>Create Account</h1><p>Register to reserve library seats.</p></div>
+<form id="registerForm">
+<div class="form-row">
+<div class="form-group"><label for="studentId">Student ID</label><input id="studentId" required></div>
+<div class="form-group"><label for="name">Name</label><input id="name" required></div>
+</div>
+<div class="form-row">
+<div class="form-group"><label for="email">Email</label><input id="email" type="email" required></div>
+<div class="form-group"><label for="department">Department</label><input id="department" required></div>
+</div>
+<div class="form-row">
+<div class="form-group"><label for="year">Year</label>
+<select id="year" required><option value="">Select Year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>Final Year</option></select>
+</div>
+<div class="form-group"><label for="password">Password</label><input id="password" type="password" required></div>
+</div>
+<div class="form-group"><label for="confirmPassword">Confirm Password</label><input id="confirmPassword" type="password" required></div>
+<button class="primary-btn full-btn" type="submit">Create Account</button>
+</form>
+<p class="auth-footer">Already have an account? <a href="login.html">Login here</a></p>
+</div>
+</main>
+<script src="js/common.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>
